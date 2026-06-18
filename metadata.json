@@ -1,0 +1,6 @@
+{
+  "name": "WAV to MP3 Converter",
+  "description": "Công cụ chuyển đổi và nén âm thanh trực tuyến từ WAV sang MP3 chất lượng cao, an toàn tuyệt đối và hoạt động hoàn toàn trên trình duyệt của bạn với tốc độ cực nhanh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
